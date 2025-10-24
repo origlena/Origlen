@@ -1,0 +1,9 @@
+# For a proper logo, use an image editor to create:
+# - 192x192 PNG with "OriGlena" text or "O" letter
+# - Blue background (#3b82f6)
+# - White text
+
+# For now, you can:
+# 1. Use favicon.svg as placeholder
+# 2. Create custom logo at: https://www.canva.com (free)
+# 3. Or use https://favicon.io to generate from text
